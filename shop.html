@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple E-Commerce</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section id="header">
+        <a href="#"><img src="image/logo.jpg" class="logo" alt="My Shop"></a>
+        
+        <div id="nav-div">
+            <ul id="navbar">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="shop.html">Shop</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li id="lg-bag">
+                    <a href="cart.html">
+                        <i class="fa-solid fa-bag-shopping"></i>
+                        <span class="cart-count"></span>
+                    </a>
+                </li>
+                <a href="#" id="close"><i class="fas fa-times"></i></a>
+            </ul>
+        </div>
+
+        <div id="mobile">
+            <a href="cart.html" class="mobile-bag">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <span class="cart-count"></span>
+            </a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>  
+
+    </section>
+
+    <section id="page-header">
+        
+        <h2>#stayhome</h2>
+        
+        <p>Save more with coupons & up to 70% off!</p>
+        
+    </section>
+
+    <section id="product1" class="section-p1">
+        
+        <div class="pro-container">
+            <div class="pro" data-id="1">
+                <img src="image/s.products/sp4.avif" alt="">
+                <div class="des">
+                    <span>UrbanWear</span>
+                    <h5>Cozy Winter Sweater</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹1299</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="pro"  data-id="2" >
+                <img src="image/products/p2.jpg" alt="">
+                <div class="des">
+                    <span>UrbanWear</span>
+                    <h5>Classic Winter Coat</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹2499</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="pro"  data-id="3">
+                <img src="image/products/p21.avif" alt="">
+                <div class="des">
+                    <span>UrbanWear</span>
+                    <h5>Elegant Ladies Wrist Watch</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹1799</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="pro"  data-id="4">
+                <img src="image/products/p22.avif" alt="">
+                <div class="des">
+                    <span>UrbanWear</span>
+                    <h5>Classic Men’s Wrist Watch</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹2199</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="pro"  data-id="5">
+                <img src="image/products/p23.avif" alt="">
+                <div class="des">
+                    <span>GlowPro</span>
+                    <h5>Professional Makeup Brush Set</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹999</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="pro"  data-id="6">
+                <img src="image/products/p36.avif" alt="">
+                <div class="des">
+                    <span>UrbanWear</span>
+                    <h5>Classic Everyday Shirt</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹599</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="pro"  data-id="7">
+                <img src="image/s.products/sp25.avif" alt="">
+                <div class="des">
+                    <span>UrbanWear</span>
+                    <h5>Casual Running Sneakers</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹1599</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+            <div class="pro"  data-id="8">
+                <img src="image/products/p26.avif" alt="">
+                <div class="des">
+                    <span>UrbanWear</span>
+                    <h5>Stylish UV Protection Sunglasses</h5>
+                    <div class="star">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>₹1299</h4>
+                </div>
+                <a href="#"><i class="fas fa-shopping-cart"></i></a>
+            </div>
+      
+            
+        </div>
+    </section>
+
+
+    <section id="pagination" class="section-p1">
+        <a class="active" href="shop.html">1</a>
+        <a href="shop2.html">2</a>
+        <a href="shop2.html">
+            <i class="fas fa-long-arrow-alt-right"></i>
+        </a>
+    </section>
+
+
+    <section id="newsletter" class="section-p1 section-m1">
+        <div class="newstext">
+            <h4>Sign Up For Newsletters</h4>
+            <p>Get E-mail updates about our latest shop and <span>special offers.</span></p>
+        </div>
+        <div class="form">
+            <input type="text" placeholder="Your e-mail address">
+            <button class="normal">Sign Up</button>
+        </div>
+    </section>
+
+    <footer class="section-p1">
+        <div class="col">
+            <img src="image/logo.jpg" alt="">
+            <h4>Contact</h4>
+            <p><strong>Address: </strong> 562 Wellington Road, Street 32, San Francisco</p>
+            <p><strong>Phone: 01 2222 365 / (+91) 01 2345 6789</strong></p>
+            <p><strong>Hours: 10:00 - 18:00, Mon - Sat</strong></p>
+            <div class="follow">
+                <h4>Follow Us</h4>
+                <div class="icon">
+                    <i class="fab fa-facebook-f"></i>
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <i class="fab fa-instagram"></i>
+                    <i class="fab fa-pinterest-p"></i>
+                    <i class="fab fa-youtube"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col">
+            <h4>About</h4>
+            <a href="#">About Us</a>
+            <a href="#">Delivery Information</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Contact Us</a>
+        </div>
+
+        <div class="col">
+            <h4>my Account</h4>
+            <a href="#">Sign In</a>
+            <a href="#">View Cart</a>
+            <a href="#">My Wishlist</a>
+            <a href="#">Track My Order</a>
+            <a href="#">Help</a>
+        </div>
+
+        <div class="col install">
+            <h4>Install App</h4>
+            <p>From App Store or Google Play</p>
+            <div class="row">
+                <img class="logo" src="image/appstore.png" alt="">
+                <img src="image/google-play-logo.png" alt="">
+            </div>
+            <p>Secured Payment Gateway</p>
+            <img src="image/payment.png" alt="">
+        </div>
+
+        <div class="copyright">
+            <p>© 2025 Tech etc - HTML CSS Ecommerce Template</p>
+        </div>
+        
+    </footer>
+ 
+    <script src="script.js"></script>
+    <script src="sproduct.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>
+
+
